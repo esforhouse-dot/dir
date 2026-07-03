@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Логотип — предпросмотр</title>
+  <style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0f1115;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding: 24px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #888;
+  }
+
+  .preview-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+  }
+
+  .card {
+    border-radius: 12px;
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    min-width: 220px;
+  }
+
+  .card.dark { background: #0f1115; border: 1px solid #2a2f38; }
+  .card.light { background: #f4f7fa; border: 1px solid #d8dee6; }
+  .card.blue { background: linear-gradient(135deg, #01497c, #0288d1); }
+
+  .card span {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.6;
+  }
+
+  .card.light span { color: #555; }
+
+  .logo {
+    width: 160px;
+    height: auto;
+    display: block;
+  }
+
+  .logo.large { width: 280px; }
+
+  .sizes {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    padding: 24px;
+    background: #14181c;
+    border: 1px solid #2a2f38;
+    border-radius: 12px;
+  }
+
+  .size-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.7rem;
+    color: #666;
+  }
+  </style>
+</head>
+<body>
+  <h1>Логотип по эскизу</h1>
+
+  <div class="preview-row">
+    <div class="card dark">
+      <img class="logo" src="./assets/logo.svg" alt="Логотип на тёмном фоне">
+      <span>Тёмный фон</span>
+    </div>
+
+    <div class="card light">
+      <img class="logo" src="./assets/logo.svg" alt="Логотип на светлом фоне">
+      <span>Светлый фон</span>
+    </div>
+
+    <div class="card blue">
+      <img class="logo" src="./assets/logo.svg" alt="Логотип на синем фоне">
+      <span>Синий фон</span>
+    </div>
+  </div>
+
+  <div class="sizes">
+    <div class="size-item">
+      <img class="logo" style="width:32px" src="./assets/logo.svg" alt="32px">
+      <span>32 px</span>
+    </div>
+    <div class="size-item">
+      <img class="logo" style="width:48px" src="./assets/logo.svg" alt="48px">
+      <span>48 px</span>
+    </div>
+    <div class="size-item">
+      <img class="logo" style="width:64px" src="./assets/logo.svg" alt="64px">
+      <span>64 px</span>
+    </div>
+    <div class="size-item">
+      <img class="logo large" src="./assets/logo.svg" alt="280px">
+      <span>280 px</span>
+    </div>
+  </div>
+</body>
+</html>
